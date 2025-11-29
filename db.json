@@ -1,0 +1,48 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "email": "admin@example.com",
+      "password": "password",
+      "name": "Admin"
+    }
+  ],
+  "tutors": [
+    {
+      "nome": "João Silva",
+      "email": "joao@mail.com",
+      "telefone": "11999999995",
+      "id": "1"
+    },
+    {
+      "id": "df5d",
+      "email": "t@t.com",
+      "nome": "Teste",
+      "telefone": "111"
+    },
+    {
+      "id": "ebae",
+      "nome": "Shara",
+      "email": "Shara@gmail.com",
+      "telefone": "99999"
+    }
+  ],
+  "animals": [
+    {
+      "id": "1",
+      "nome": "Bobby",
+      "especie": "cachorro",
+      "raca": "Labrador",
+      "idade": 3,
+      "tutorId": 1
+    },
+    {
+      "id": "adfc",
+      "nome": "Violetta",
+      "especie": "cachorro",
+      "raca": "SRD",
+      "idade": 8,
+      "tutorId": "ebae"
+    }
+  ]
+}
